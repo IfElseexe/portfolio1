@@ -2,1277 +2,483 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ajibade Emmanuel | Software Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ajibade Emmanuel | Software Engineer in Lagos</title>
+<meta name="description" content="Ajibade Emmanuel Tioluwaniemi is a software engineer in Lagos. B.Sc. Software Engineering, Bowen University, 2026. Web applications, machine learning and IoT, with eight projects online." />
+<meta name="theme-color" content="#41030e" />
+<meta property="og:title" content="Ajibade Emmanuel | Software Engineer in Lagos" />
+<meta property="og:description" content="Web applications, machine learning and IoT. Eight projects online, three of them for clients in Abuja." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://portfolio1-lemon-omega-85.vercel.app/assets/portrait.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Clash+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+/* Tokens. One spacing scale, used everywhere. */
 :root {
-  --bg: #f9f9f8;
-  --surface: #ffffff;
-  --surface-raised: #ffffff;
-  --border: #e8e6e1;
-  --border-strong: #d0cdc7;
-  --text-primary: #111110;
-  --text-secondary: #6b6860;
-  --text-muted: #a09e9a;
-  --accent: #1a56db;
-  --accent-2: #0d3b9e;
-  --accent-bg: #eff4ff;
-  --accent-border: #c7d9ff;
-  --gold: #c9a84c;
-  --gold-bg: #fdf7e8;
-  --green: #16a34a;
-  --green-bg: #f0fdf4;
-  --purple: #7c3aed;
-  --purple-bg: #f5f3ff;
-  --coral: #e2431e;
-  --coral-bg: #fff4f0;
-  --font-sans: 'Plus Jakarta Sans', sans-serif;
-  --font-display: 'Plus Jakarta Sans', sans-serif;
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 20px;
-  --radius-xl: 28px;
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
-  --shadow: 0 4px 16px rgba(0,0,0,0.07), 0 1px 4px rgba(0,0,0,0.04);
-  --shadow-lg: 0 16px 48px rgba(0,0,0,0.10), 0 4px 12px rgba(0,0,0,0.05);
-  --nav-h: 68px;
-  --nav-bg: rgba(249,249,248,0.88);
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 32px;
+  --s6: 48px;
+  --s7: 64px;
+  --s8: 96px;
+
+  --deep: #41030e;
+  --deep-line: #5e1827;
+  --burgundy: #7a1226;
+  --navy: #14132a;
+  --brass: #d6ae5a;
+  --cream: #f6efe6;
+  --cream-soft: #d8c9bb;
+  --paper: #f7f3ee;
+  --paper-alt: #ede6dc;
+  --ink: #17110f;
+  --muted: #564d46;
+  --line: #d3c9bc;
+
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  --wrap: 1120px;
+  --header-h: 64px;
 }
 
-html { scroll-behavior: smooth; }
-
-/* ── THEME: DARK ── */
-@media (prefers-color-scheme: dark) {
-:root {
-  --bg: #0e0f13;
-  --surface: #16171d;
-  --surface-raised: #1b1c23;
-  --border: #262830;
-  --border-strong: #34363f;
-  --text-primary: #eeede8;
-  --text-secondary: #a3a29b;
-  --text-muted: #6d6c66;
-  --accent: #7c9aff;
-  --accent-2: #a5b8ff;
-  --accent-bg: rgba(124,154,255,0.10);
-  --accent-border: rgba(124,154,255,0.28);
-  --gold-bg: rgba(201,168,76,0.12);
-  --green-bg: rgba(22,163,74,0.12);
-  --purple-bg: rgba(148,110,255,0.13);
-  --coral-bg: rgba(226,67,30,0.12);
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.5);
-  --shadow: 0 4px 16px rgba(0,0,0,0.55);
-  --shadow-lg: 0 16px 48px rgba(0,0,0,0.6);
-  --nav-bg: rgba(14,15,19,0.85);
-}
-.type-fin { background: var(--gold-bg); color: #d9bb6a; }
-.type-ecom { background: var(--gold-bg); color: #d9bb6a; }
-.type-rest { background: var(--green-bg); color: #52c57e; }
-.type-law { background: var(--accent-bg); color: #9ab1ff; }
-.type-def { background: rgba(120,140,90,0.16); color: #a8bd85; }
-.project-card .preview-bg { opacity: 0.2; }
-.project-card:hover .preview-bg { opacity: 0.3; }
-}
-
-/* ── FADED PROJECT PREVIEWS ── */
-.project-card .preview-bg { position:absolute; inset:0; z-index:0; background-size:cover; background-position:center; opacity:0.17; pointer-events:none; transition:opacity .3s; }
-.project-card:hover .preview-bg { opacity:0.25; }
-.project-card .preview-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg, transparent 25%, var(--surface) 97%); }
-.project-card > *:not(.preview-bg) { position:relative; z-index:1; }
-.preview-grad-a { background-image:linear-gradient(135deg, var(--accent-bg), transparent 60%); opacity:.8 !important; }
-.preview-grad-g { background-image:linear-gradient(135deg, var(--green-bg), transparent 60%); opacity:.8 !important; }
-.preview-grad-p { background-image:linear-gradient(135deg, var(--purple-bg), transparent 60%); opacity:.8 !important; }
-.preview-grad-o { background-image:linear-gradient(135deg, var(--gold-bg), transparent 60%); opacity:.8 !important; }
-
-/* ── WHATSAPP FLOAT ── */
-.wa-float { position:fixed; bottom:22px; right:22px; z-index:90; width:56px; height:56px; border-radius:50%; background:#25D366; display:none; align-items:center; justify-content:center; box-shadow:0 10px 28px rgba(0,0,0,.3); transition:transform .15s; }
-.wa-float:hover { transform:scale(1.08); }
-.wa-float svg { width:30px; height:30px; fill:#fff; }
-.wa-float.show { display:flex; }
-
-
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
-  font-family: var(--font-sans);
-  background: var(--bg);
-  color: var(--text-primary);
-  font-size: 16px;
-  line-height: 1.7;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
+h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
 
-/* ── NOISE TEXTURE overlay ── */
-body::before {
-  content: '';
-  position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-  opacity: 0.4;
-}
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+.on-paper :focus-visible { outline-color: var(--burgundy); }
 
-/* ── NAV ── */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-  height: var(--nav-h);
-  background: var(--nav-bg);
-  backdrop-filter: blur(20px) saturate(180%);
-  border-bottom: 1px solid var(--border);
-}
-.nav-inner {
-  max-width: 1160px; margin: 0 auto;
-  height: 100%; padding: 0 2rem;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.nav-logo {
-  display: flex; align-items: center; gap: 10px;
-  text-decoration: none;
-}
-.nav-logo-mark {
-  width: 34px; height: 34px; border-radius: 10px;
-  background: var(--text-primary);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 14px; font-weight: 700; color: var(--bg);
-  letter-spacing: -0.03em;
-}
-.nav-logo-text {
-  font-size: 0.95rem; font-weight: 600; color: var(--text-primary);
-  letter-spacing: -0.01em;
-}
-.nav-links { display: flex; align-items: center; gap: 0.25rem; list-style: none; }
-.nav-links a {
-  font-size: 0.875rem; font-weight: 500; color: var(--text-secondary);
-  text-decoration: none; padding: 0.45rem 0.85rem;
-  border-radius: var(--radius-sm); transition: all 0.2s;
-}
-.nav-links a:hover { color: var(--text-primary); background: var(--border); }
-.nav-cta {
-  font-size: 0.85rem; font-weight: 600;
-  background: var(--text-primary); color: var(--bg);
-  padding: 0.5rem 1.1rem; border-radius: var(--radius-sm);
-  text-decoration: none; transition: all 0.2s;
-}
-.nav-cta:hover { opacity: 0.85; transform: translateY(-1px); }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--s4); }
+@media (min-width: 860px) { .wrap { padding: 0 var(--s6); } }
 
-/* ── HERO ── */
-.hero {
-  min-height: 100vh;
-  padding-top: var(--nav-h);
-  display: flex; flex-direction: column; justify-content: center;
-  padding-left: clamp(1.5rem, 5vw, 4rem);
-  padding-right: clamp(1.5rem, 5vw, 4rem);
-  position: relative; overflow: hidden;
+.skip {
+  position: absolute; left: var(--s3); top: -80px; z-index: 50;
+  background: var(--brass); color: var(--deep); padding: var(--s2) var(--s3); font-weight: 600;
+}
+.skip:focus { top: var(--s3); }
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
-/* hero gradient blobs */
-.hero::after {
-  content: '';
-  position: absolute; top: -200px; right: -200px;
-  width: 700px; height: 700px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(26,86,219,0.06) 0%, transparent 70%);
-  pointer-events: none;
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  height: var(--header-h);
+  background: var(--deep);
+  border-bottom: 1px solid var(--deep-line);
+  color: var(--cream);
 }
+.site-header .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--s4); }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; text-decoration: none; letter-spacing: -0.01em; }
+.site-nav { display: flex; align-items: center; gap: var(--s4); }
+.site-nav a { text-decoration: none; font-size: 0.9375rem; font-weight: 500; color: var(--cream-soft); padding: var(--s2) 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--cream); border-bottom-color: var(--brass); }
+@media (max-width: 599px) { .site-nav .opt { display: none; } }
 
-.hero-inner {
-  max-width: 1160px; margin: 0 auto; width: 100%;
-  display: grid; grid-template-columns: 1fr 420px;
-  gap: 5rem; align-items: center;
-  position: relative; z-index: 1;
-}
-
-.hero-eyebrow {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: var(--accent-bg); border: 1px solid var(--accent-border);
-  color: var(--accent); font-size: 0.78rem; font-weight: 600;
-  letter-spacing: 0.06em; text-transform: uppercase;
-  padding: 0.35rem 0.9rem; border-radius: 20px;
-  margin-bottom: 1.75rem;
-}
-.eyebrow-dot {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: var(--accent); animation: pulse-dot 2s infinite;
-}
-@keyframes pulse-dot {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.8); }
-}
-
-.hero-name {
-  font-size: clamp(2.8rem, 5.5vw, 4.5rem);
-  font-weight: 700; line-height: 1.05;
-  letter-spacing: -0.04em; color: var(--text-primary);
-  margin-bottom: 0.5rem;
-}
-.hero-name span {
-  background: linear-gradient(135deg, var(--accent) 0%, #6366f1 100%);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.hero-role {
-  font-size: 1.2rem; font-weight: 500; color: var(--text-secondary);
-  margin-bottom: 1.5rem; letter-spacing: -0.01em;
-}
-
-.hero-desc {
-  font-size: 1rem; color: var(--text-secondary);
-  max-width: 500px; margin-bottom: 2.5rem; line-height: 1.8;
-}
-
-.hero-actions { display: flex; gap: 0.875rem; flex-wrap: wrap; margin-bottom: 3rem; }
-
+/* Buttons: colour swap on hover, no fading */
 .btn {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.75rem 1.6rem; border-radius: var(--radius-sm);
-  font-size: 0.9rem; font-weight: 600; text-decoration: none;
-  transition: all 0.22s; cursor: pointer; border: none; font-family: inherit;
+  display: inline-block;
+  padding: var(--s3) var(--s4);
+  font-family: var(--font-body); font-size: 1rem; font-weight: 600; line-height: 1;
+  text-decoration: none;
+  border: 2px solid transparent; border-radius: 4px;
+  cursor: pointer;
 }
-.btn-primary {
-  background: var(--text-primary); color: var(--bg);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-}
-.btn-primary:hover { background: #222; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
-.btn-secondary {
-  background: var(--surface); color: var(--text-primary);
-  border: 1.5px solid var(--border-strong);
-  box-shadow: var(--shadow-sm);
-}
-.btn-secondary:hover { border-color: var(--text-primary); transform: translateY(-2px); box-shadow: var(--shadow); }
+.btn-brass { background: var(--brass); color: var(--deep); border-color: var(--brass); }
+.btn-brass:hover { background: var(--cream); border-color: var(--cream); }
+.btn-outline { color: var(--cream); border-color: var(--cream-soft); }
+.btn-outline:hover { background: var(--cream); color: var(--deep); border-color: var(--cream); }
+.btn-solid { background: var(--burgundy); color: var(--cream); border-color: var(--burgundy); }
+.btn-solid:hover { background: var(--ink); border-color: var(--ink); }
 
-/* hero stats */
-.hero-stats { display: flex; gap: 2rem; }
-.stat { display: flex; flex-direction: column; gap: 0.1rem; }
-.stat-num {
-  font-size: 1.6rem; font-weight: 700; color: var(--text-primary);
-  letter-spacing: -0.03em; line-height: 1;
+/* Hero */
+.hero { background: var(--deep); color: var(--cream); overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: var(--s6); align-items: end; }
+.hero-copy { padding-top: var(--s7); }
+.hero h1 {
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(2.75rem, 9vw, 5rem);
+  line-height: 1; letter-spacing: -0.03em;
+  margin-bottom: var(--s4);
 }
-.stat-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
-
-/* hero photo card */
-.hero-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  padding: 2rem;
-  box-shadow: var(--shadow-lg);
-  position: relative;
-}
-.hero-card::before {
-  content: '';
-  position: absolute; inset: -1px; border-radius: var(--radius-xl);
-  background: linear-gradient(135deg, var(--accent-border) 0%, transparent 60%);
-  z-index: -1;
-}
-.photo-ring {
-  width: 200px; height: 200px; border-radius: 50%;
-  background: var(--bg);
-  border: 3px solid var(--border);
-  overflow: hidden; margin: 0 auto 1.5rem;
-  position: relative;
-}
-.photo-ring img {
-  width: 100%; height: 100%; object-fit: cover;
-}
-.photo-fallback {
-  width: 100%; height: 100%;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 0.5rem;
-  color: var(--text-muted); font-size: 0.8rem; text-align: center;
-}
-.card-name {
-  text-align: center; font-size: 1.05rem; font-weight: 700;
-  color: var(--text-primary); letter-spacing: -0.02em; margin-bottom: 0.25rem;
-}
-.card-title {
-  text-align: center; font-size: 0.825rem; color: var(--text-muted);
-  font-weight: 500; margin-bottom: 1.25rem;
-}
-.card-badges {
-  display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center;
-  margin-bottom: 1.25rem;
-}
-.card-badge {
-  font-size: 0.72rem; font-weight: 600; padding: 0.3rem 0.7rem;
-  border-radius: 20px;
-}
-.badge-blue { background: var(--accent-bg); color: var(--accent); border: 1px solid var(--accent-border); }
-.badge-green { background: var(--green-bg); color: var(--green); }
-.badge-purple { background: var(--purple-bg); color: var(--purple); }
-
-.card-divider { height: 1px; background: var(--border); margin-bottom: 1.25rem; }
-
-.card-info { display: flex; flex-direction: column; gap: 0.6rem; }
-.card-info-row {
-  display: flex; align-items: center; gap: 0.6rem;
-  font-size: 0.82rem; color: var(--text-secondary);
-}
-.card-info-icon {
-  width: 26px; height: 26px; border-radius: 6px;
-  background: var(--bg); border: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.card-info-icon svg { width: 13px; height: 13px; }
-
-/* ── SECTION COMMONS ── */
-.section {
-  padding: 7rem clamp(1.5rem, 5vw, 4rem);
-  position: relative;
-}
-.section-inner { max-width: 1160px; margin: 0 auto; }
-
-.section-header { margin-bottom: 3.5rem; }
-.section-eyebrow {
-  display: inline-flex; align-items: center; gap: 6px;
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--accent);
-  margin-bottom: 0.75rem;
-}
-.eyebrow-line {
-  width: 24px; height: 2px; background: var(--accent); border-radius: 2px;
-}
-.section-title {
-  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
-  font-weight: 700; letter-spacing: -0.03em;
-  color: var(--text-primary); line-height: 1.1; margin-bottom: 0.75rem;
-}
-.section-desc {
-  font-size: 1rem; color: var(--text-secondary);
-  max-width: 540px; line-height: 1.8;
+.hero h1 span { display: block; }
+.hero-role { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.25rem, 3vw, 1.5rem); line-height: 1.3; color: var(--brass); margin-bottom: var(--s3); }
+.hero-text { max-width: 34rem; color: var(--cream-soft); margin-bottom: var(--s5); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--s3); margin-bottom: var(--s6); }
+.hero-facts { display: grid; gap: var(--s3); border-top: 1px solid var(--deep-line); padding-top: var(--s4); max-width: 34rem; }
+.hero-facts div { display: grid; grid-template-columns: 7rem 1fr; gap: var(--s3); }
+.hero-facts dt { color: var(--brass); padding-top: var(--s1); }
+.hero-facts dd { color: var(--cream); font-size: 1rem; }
+.hero-photo { align-self: end; justify-self: center; width: 100%; max-width: 30rem; }
+.hero-photo img { width: 100%; }
+.hero-copy-end { padding-bottom: var(--s7); }
+@media (min-width: 860px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: var(--s7); }
+  .hero-copy { padding-top: var(--s8); padding-bottom: var(--s8); }
+  .hero-copy-end { padding-bottom: 0; }
+  .hero-photo { justify-self: end; }
 }
 
-/* alternate bg */
-.section-alt { background: var(--surface); }
+/* Sections */
+.section { padding: var(--s7) 0; }
+@media (min-width: 860px) { .section { padding: var(--s8) 0; } }
+.section.alt { background: var(--paper-alt); }
+.section-head { margin-bottom: var(--s6); }
+.section-head .mono { color: var(--burgundy); display: block; margin-bottom: var(--s2); }
+.section-head h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.875rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; max-width: 26ch; }
+section[id] { scroll-margin-top: var(--header-h); }
 
-/* ── SKILLS ── */
-.skills-layout {
-  display: grid; grid-template-columns: 280px 1fr; gap: 3rem; align-items: start;
+/* Work */
+.group-title { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; padding-bottom: var(--s3); border-bottom: 2px solid var(--ink); }
+.group + .group { margin-top: var(--s7); }
+.row { display: grid; grid-template-columns: 1fr; gap: var(--s2); padding: var(--s5) 0; border-bottom: 1px solid var(--line); }
+.row-num { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--muted); }
+.row h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.01em; margin-bottom: var(--s1); }
+.row-type { font-size: 0.9375rem; color: var(--burgundy); font-weight: 600; }
+.row-body p + p { margin-top: var(--s3); }
+.row-stack { font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
+.row-links { display: flex; flex-wrap: wrap; gap: var(--s4); padding-top: var(--s2); }
+.link {
+  font-weight: 600; color: var(--burgundy);
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px;
 }
-.skills-sidebar { position: sticky; top: calc(var(--nav-h) + 2rem); }
-.skills-sidebar-title {
-  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem;
-}
-.skill-category-list { display: flex; flex-direction: column; gap: 0.35rem; }
-.skill-cat-btn {
-  display: flex; align-items: center; gap: 10px;
-  padding: 0.65rem 1rem; border-radius: var(--radius-sm);
-  font-size: 0.875rem; font-weight: 500; color: var(--text-secondary);
-  background: none; border: none; cursor: pointer;
-  font-family: inherit; text-align: left; width: 100%;
-  transition: all 0.15s;
-}
-.skill-cat-btn:hover { background: var(--border); color: var(--text-primary); }
-.skill-cat-btn.active {
-  background: var(--accent-bg); color: var(--accent);
-  font-weight: 600;
-}
-.cat-dot {
-  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-}
-
-.skills-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 1rem;
-}
-.skill-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.25rem 1.5rem;
-  transition: all 0.2s;
-}
-.skill-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); transform: translateY(-2px); }
-.skill-card-label {
-  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; margin-bottom: 0.875rem;
-}
-.skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.skill-tag {
-  font-size: 0.78rem; font-weight: 500; padding: 0.28rem 0.65rem;
-  background: var(--bg); color: var(--text-secondary);
-  border-radius: 6px; border: 1px solid var(--border);
+.link:hover { color: var(--ink); text-decoration-thickness: 4px; }
+@media (min-width: 860px) {
+  .row { grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 1.8fr) 9rem; gap: var(--s4); align-items: start; }
+  .row-links { flex-direction: column; gap: var(--s2); padding-top: 0; align-items: flex-start; }
 }
 
-/* ── PROJECTS ── */
-.projects-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
+/* Skills */
+.skills { border-top: 2px solid var(--ink); }
+.skill-row { display: grid; grid-template-columns: 1fr; gap: var(--s1); padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
+.skill-row dt { font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; }
+.skill-row dd { color: var(--muted); }
+@media (min-width: 860px) {
+  .skill-row { grid-template-columns: 14rem 1fr; gap: var(--s4); padding: var(--s4) 0; }
 }
 
-.project-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 2rem;
-  display: flex; flex-direction: column;
-  transition: all 0.25s;
-  position: relative; overflow: hidden;
-}
-.project-card::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0;
-  height: 3px; border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-}
-.project-card.iot::before { background: linear-gradient(90deg, var(--accent), #6366f1); }
-.project-card.ai-nlp::before { background: linear-gradient(90deg, var(--green), #06b6d4); }
-.project-card.fintech::before { background: linear-gradient(90deg, var(--gold), var(--coral)); }
-.project-card.mobile::before { background: linear-gradient(90deg, var(--purple), #ec4899); }
-.project-card.ecom::before { background: linear-gradient(90deg, #f0b400, #111110); }
-.project-card.rest::before { background: linear-gradient(90deg, #25D366, #E8B84B); }
-.project-card.law::before { background: linear-gradient(90deg, #122E5F, #C9A227); }
-.project-card.def::before { background: linear-gradient(90deg, #232D1E, #C9A85C); }
+/* About */
+.about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
+.about-text p + p { margin-top: var(--s3); }
+.about-text { max-width: 38rem; }
+.facts { border-top: 2px solid var(--ink); }
+.facts div { padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--burgundy); margin-bottom: var(--s1); }
+.facts dd { font-weight: 500; }
+@media (min-width: 860px) { .about-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--s7); } }
 
-.project-card:hover {
-  border-color: var(--border-strong); box-shadow: var(--shadow-lg);
-  transform: translateY(-4px);
-}
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
+.contact-email { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 5vw, 2.25rem); letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; display: inline-block; margin-bottom: var(--s4); }
+.contact-links { display: flex; flex-wrap: wrap; gap: var(--s4); margin-top: var(--s4); }
+.roles { border-top: 2px solid var(--ink); }
+.roles li { padding: var(--s3) 0; border-bottom: 1px solid var(--line); font-weight: 500; }
+.roles-title { margin-bottom: var(--s3); color: var(--burgundy); display: block; }
+@media (min-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--s7); } }
 
-.project-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
-
-.project-type {
-  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; padding: 0.3rem 0.75rem;
-  border-radius: 20px;
-}
-.type-iot { background: var(--accent-bg); color: var(--accent); }
-.type-ai { background: var(--green-bg); color: var(--green); }
-.type-fin { background: var(--gold-bg); color: #92701e; }
-.type-mobile { background: var(--purple-bg); color: var(--purple); }
-.type-ecom { background: #fdf9e7; color: #8a6d00; }
-.type-rest { background: #eaf5ee; color: #1f6b3a; }
-.type-law { background: #eef1f8; color: #24406e; }
-.type-def { background: #eff3e6; color: #4e5f33; }
-
-.project-links-top { display: flex; gap: 0.5rem; }
-.icon-btn {
-  width: 32px; height: 32px; border-radius: 8px;
-  background: var(--bg); border: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: center;
-  text-decoration: none; transition: all 0.2s; color: var(--text-secondary);
-}
-.icon-btn:hover { border-color: var(--border-strong); background: var(--surface); color: var(--text-primary); }
-.icon-btn svg { width: 14px; height: 14px; }
-
-.project-name {
-  font-size: 1.2rem; font-weight: 700;
-  color: var(--text-primary); letter-spacing: -0.02em;
-  margin-bottom: 0.6rem;
-}
-.project-desc {
-  font-size: 0.9rem; color: var(--text-secondary);
-  flex: 1; margin-bottom: 1.5rem; line-height: 1.75;
-}
-
-.project-stack { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.5rem; }
-.stack-pill {
-  font-size: 0.75rem; font-weight: 600; padding: 0.25rem 0.65rem;
-  background: var(--bg); color: var(--text-secondary);
-  border-radius: 6px; border: 1px solid var(--border);
-  font-family: 'SF Mono', 'Fira Code', monospace;
-}
-
-.project-footer {
-  display: flex; gap: 0.75rem; align-items: center;
-  padding-top: 1.25rem; border-top: 1px solid var(--border);
-}
-.project-link-btn {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  font-size: 0.83rem; font-weight: 600; text-decoration: none;
-  padding: 0.5rem 1rem; border-radius: var(--radius-sm);
-  transition: all 0.2s;
-}
-.link-primary {
-  background: var(--text-primary); color: var(--bg);
-}
-.link-primary:hover { background: #222; transform: translateY(-1px); }
-.link-ghost {
-  color: var(--text-secondary);
-  border: 1px solid var(--border);
-}
-.link-ghost:hover { border-color: var(--border-strong); color: var(--text-primary); }
-
-/* ── ABOUT ── */
-.about-grid {
-  display: grid; grid-template-columns: 1fr 380px; gap: 4rem; align-items: start;
-}
-.about-text p {
-  color: var(--text-secondary); font-size: 0.975rem;
-  margin-bottom: 1.25rem; line-height: 1.85;
-}
-.about-text p:last-child { margin-bottom: 0; }
-.about-highlight {
-  color: var(--text-primary); font-weight: 600;
-}
-.about-cards { display: flex; flex-direction: column; gap: 1rem; }
-.info-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.25rem 1.5rem;
-  box-shadow: var(--shadow-sm);
-}
-.info-card-label {
-  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem;
-}
-.info-card-value {
-  font-size: 0.95rem; font-weight: 600; color: var(--text-primary);
-  margin-bottom: 0.2rem;
-}
-.info-card-sub { font-size: 0.825rem; color: var(--text-muted); }
-
-.availability-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: var(--green-bg); border: 1px solid #bbf7d0;
-  color: var(--green); font-size: 0.8rem; font-weight: 600;
-  padding: 0.5rem 1rem; border-radius: 20px; margin-top: 1.5rem;
-}
-.avail-dot {
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--green); animation: pulse-dot 2s infinite;
-}
-
-/* ── CONTACT ── */
-.contact-grid {
-  display: grid; grid-template-columns: 1fr 420px; gap: 4rem; align-items: start;
-}
-.contact-intro {
-  font-size: 1rem; color: var(--text-secondary);
-  line-height: 1.8; margin-bottom: 2rem;
-}
-.contact-methods { display: flex; flex-direction: column; gap: 0.875rem; }
-.contact-row {
-  display: flex; align-items: center; gap: 1rem;
-  padding: 1rem 1.25rem;
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); text-decoration: none;
-  transition: all 0.2s; color: inherit;
-}
-.contact-row:hover { border-color: var(--accent-border); box-shadow: var(--shadow); transform: translateX(4px); }
-.contact-icon-wrap {
-  width: 42px; height: 42px; border-radius: 10px;
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.ci-blue { background: var(--accent-bg); color: var(--accent); }
-.ci-gray { background: var(--bg); color: var(--text-primary); }
-.ci-linkedin { background: #e8f0fe; color: #0077b5; }
-.contact-icon-wrap svg { width: 20px; height: 20px; }
-.contact-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
-.contact-value { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
-
-.open-card {
-  background: linear-gradient(135deg, var(--text-primary) 0%, #1e293b 100%);
-  border-radius: var(--radius-lg);
-  padding: 2rem;
-  color: white; position: relative; overflow: hidden;
-}
-.open-card::before {
-  content: ''; position: absolute; top: -80px; right: -80px;
-  width: 200px; height: 200px; border-radius: 50%;
-  background: rgba(255,255,255,0.04);
-}
-.open-card-tag {
-  display: inline-flex; align-items: center; gap: 7px;
-  background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18);
-  color: white; font-size: 0.75rem; font-weight: 600;
-  padding: 0.35rem 0.85rem; border-radius: 20px; margin-bottom: 1.25rem;
-}
-.open-card h3 {
-  font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em;
-  margin-bottom: 0.75rem; line-height: 1.25;
-}
-.open-card p {
-  font-size: 0.875rem; color: rgba(255,255,255,0.7);
-  line-height: 1.75; margin-bottom: 1.5rem;
-}
-.open-card-list {
-  display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.75rem;
-}
-.open-card-item {
-  display: flex; align-items: center; gap: 8px;
-  font-size: 0.85rem; color: rgba(255,255,255,0.85);
-}
-.check-icon {
-  width: 18px; height: 18px; border-radius: 50%;
-  background: rgba(255,255,255,0.15); flex-shrink: 0;
-  display: flex; align-items: center; justify-content: center;
-}
-.check-icon svg { width: 10px; height: 10px; }
-.open-cta {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  background: white; color: var(--text-primary);
-  font-size: 0.875rem; font-weight: 700;
-  padding: 0.75rem 1.5rem; border-radius: var(--radius-sm);
-  text-decoration: none; transition: all 0.2s;
-}
-.open-cta:hover { background: #f0f0f0; transform: translateY(-1px); }
-
-/* ── FOOTER ── */
-footer {
-  background: var(--text-primary); color: var(--bg);
-  padding: 3rem clamp(1.5rem, 5vw, 4rem);
-}
-.footer-inner {
-  max-width: 1160px; margin: 0 auto;
-  display: flex; justify-content: space-between; align-items: center;
-}
-.footer-name {
-  font-size: 1rem; font-weight: 700; letter-spacing: -0.02em;
-  margin-bottom: 0.25rem;
-}
-.footer-sub { font-size: 0.825rem; color: rgba(255,255,255,0.5); }
-.footer-links { display: flex; gap: 1.5rem; }
-.footer-link {
-  font-size: 0.825rem; color: rgba(255,255,255,0.5);
-  text-decoration: none; transition: color 0.2s;
-}
-.footer-link:hover { color: white; }
-
-/* ── SCROLL REVEAL ── */
-.reveal {
-  opacity: 0; transform: translateY(24px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-
-/* ── MOBILE ── */
-@media (max-width: 960px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
-  .hero-card { max-width: 360px; }
-  .skills-layout { grid-template-columns: 1fr; }
-  .skills-sidebar { position: static; }
-  .skill-category-list { flex-direction: row; flex-wrap: wrap; }
-  .projects-grid { grid-template-columns: 1fr; }
-  .about-grid { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .footer-inner { flex-direction: column; gap: 1.5rem; text-align: center; }
-}
-@media (max-width: 640px) {
-  .nav-links { display: none; }
-  .hero-stats { gap: 1.5rem; }
-  .skills-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 400px) {
-  .skills-grid { grid-template-columns: 1fr; }
-}
+/* Footer */
+.site-footer { background: var(--navy); color: var(--cream); padding: var(--s6) 0; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s4); align-items: flex-end; }
+.footer-name { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; }
+.footer-sub { color: var(--cream-soft); font-size: 0.9375rem; }
+.footer-links { display: flex; gap: var(--s4); }
+.footer-links a { color: var(--cream); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.footer-links a:hover { color: var(--brass); text-decoration-thickness: 4px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#work">Skip to projects</a>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-inner">
-    <a href="#home" class="nav-logo">
-      <div class="nav-logo-mark">AE</div>
-      <span class="nav-logo-text">Ajibade Emmanuel</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#about">About</a></li>
-    </ul>
-    <a href="mailto:ajibadetoluwa806@gmail.com" class="nav-cta">Get in touch</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Ajibade Emmanuel</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a class="opt" href="#skills">Skills</a>
+      <a class="opt" href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<!-- HERO -->
-<section id="home" class="section" style="background: var(--bg); padding-bottom: 5rem;">
-  <div class="hero-inner">
-    <div class="reveal">
-      <div class="hero-eyebrow">
-        <span class="eyebrow-dot"></span>
-        Open to work · B.Sc Software Engineering
-      </div>
-      <h1 class="hero-name">
-        Ajibade<br /><span>Emmanuel</span><br />Tioluwaniemi
-      </h1>
-      <p class="hero-role">Full-Stack Engineer & AI Systems Builder</p>
-      <p class="hero-desc">
-        Fresh graduate from Bowen University. I build production-grade web apps, AI-powered platforms, 
-        IoT systems, and mobile apps, things that are live on the internet, not collecting dust on GitHub.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View Projects ↓</a>
-        <a href="https://github.com/IfElseexe" target="_blank" class="btn btn-secondary">GitHub ↗</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-num">4+</span>
-          <span class="stat-label">Deployed projects</span>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1><span>Ajibade</span><span>Emmanuel</span><span>Tioluwaniemi</span></h1>
+          <p class="hero-role">Software engineer in Lagos, Nigeria.</p>
+          <p class="hero-text">I graduated from Bowen University in 2026. For my final year project I built an ESP32 weather station with its own live dashboard. Eight of my projects are online today, and three of them are websites for clients in Abuja.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="#work">See my work</a>
+            <a class="btn btn-outline" href="mailto:ajibadetoluwa806@gmail.com">Email me</a>
+          </div>
+          <dl class="hero-facts hero-copy-end">
+            <div><dt class="mono">Degree</dt><dd>B.Sc. Software Engineering, Bowen University, 2026</dd></div>
+            <div><dt class="mono">Looking for</dt><dd>Full-time roles, contracts and freelance work</dd></div>
+            <div><dt class="mono">Location</dt><dd>Lagos. Open to remote work and relocation.</dd></div>
+          </dl>
         </div>
-        <div class="stat">
-          <span class="stat-num">8+</span>
-          <span class="stat-label">Technologies</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">2026</span>
-          <span class="stat-label">Graduate</span>
+        <div class="hero-photo">
+          <picture>
+            <source srcset="assets/portrait.webp" type="image/webp" />
+            <img src="assets/portrait.jpg" width="1122" height="1402" alt="Ajibade Emmanuel in a navy double-breasted suit, seated against a burgundy backdrop" fetchpriority="high" />
+          </picture>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="hero-card reveal" style="transition-delay: 0.15s;">
-      <div class="photo-ring">
-        <img src="profile.jpg" alt="Ajibade Emmanuel"
-          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="photo-fallback" style="display:none;">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
-          </svg>
-          <span style="font-size:0.75rem; color: var(--text-muted); margin-top: 4px;">Add profile.jpg to repo root</span>
-        </div>
+  <section id="work" class="section on-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono">01 Work</span>
+        <h2>Eight projects, all online and open to inspect.</h2>
       </div>
-      <div class="card-name">Ajibade Emmanuel Tioluwaniemi</div>
-      <div class="card-title">Software Engineer · Bowen University '26</div>
-      <div class="card-badges">
-        <span class="card-badge badge-blue">Full-Stack</span>
-        <span class="card-badge badge-green">AI / ML</span>
-        <span class="card-badge badge-purple">IoT</span>
+
+      <div class="group">
+        <h3 class="group-title">Software and research</h3>
+
+        <article class="row">
+          <p class="row-num">01</p>
+          <div>
+            <h3>NaijaFactCheck</h3>
+            <p class="row-type">AI, claim verification</p>
+          </div>
+          <div class="row-body">
+            <p>Checks news claims against the web. Groq's Llama 3.1 analyses each claim, DuckDuckGo supplies sources to compare it with, and Supabase handles accounts and saved checks. Built around Nigerian media.</p>
+            <p class="row-stack">FastAPI, React, Groq Llama 3.1, Supabase, DuckDuckGo API, Python</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://naijafactcheck-lilac.vercel.app/" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">02</p>
+          <div>
+            <h3>Fraud Detection System</h3>
+            <p class="row-type">Machine learning, fintech</p>
+          </div>
+          <div class="row-body">
+            <p>An XGBoost classifier trained on a Kaggle transaction dataset, with SMOTE to correct the class imbalance. It reaches a ROC-AUC of 0.9971. A Flask API serves predictions to a React front end.</p>
+            <p class="row-stack">XGBoost, SMOTE, Flask, React, Python, Render, Vercel</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://fraud-detection-sooty.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">03</p>
+          <div>
+            <h3>IoT Weather Monitoring System</h3>
+            <p class="row-type">Final year project</p>
+          </div>
+          <div class="row-body">
+            <p>An ESP32 node reads temperature and humidity (DHT22), pressure (BMP280) and rain, then streams the readings to a Next.js dashboard. When the sensors go offline, the dashboard falls back to Open-Meteo data. Defended and deployed.</p>
+            <p class="row-stack">ESP32, C++, Next.js, Node.js, MongoDB, Vercel, Render</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://weather-station-nu.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">04</p>
+          <div>
+            <h3>AI Skincare App</h3>
+            <p class="row-type">Mobile, Android</p>
+          </div>
+          <div class="row-body">
+            <p>A skincare shop that classifies your skin type with a CNN computer vision model and recommends products to match. React Native and Expo on the front, FastAPI and Supabase behind it.</p>
+            <p class="row-stack">React Native, Expo, FastAPI, Supabase, CNN, Python</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://expo.dev/accounts/emmanuel_codes22/projects/SkinCareApp/builds/63cd313d-649f-49f5-8c60-276397ddb3be" target="_blank" rel="noopener">Download APK</a>
+            <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
       </div>
-      <div class="card-divider"></div>
-      <div class="card-info">
-        <div class="card-info-row">
-          <div class="card-icon-wrap" style="width:26px;height:26px;border-radius:6px;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+
+      <div class="group">
+        <h3 class="group-title">Websites</h3>
+
+        <article class="row">
+          <p class="row-num">05</p>
+          <div>
+            <h3>Fadacon and CG Chambers</h3>
+            <p class="row-type">Client work, law firm in Abuja</p>
           </div>
-          Lagos, Nigeria
+          <div class="row-body">
+            <p>Corporate site with an enquiry form where visitors describe their legal matter, such as a land agreement or litigation. It reaches the firm as a structured WhatsApp or email message. Navy and gold, with a consultation bar on mobile.</p>
+            <p class="row-stack">HTML, CSS, JavaScript, WhatsApp, Vercel</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://fadaconchambers.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe/fadacon-chambers" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">06</p>
+          <div>
+            <h3>FAVDAVCON and CG Nig Ltd</h3>
+            <p class="row-type">Client work, supply company in Abuja</p>
+          </div>
+          <div class="row-body">
+            <p>A fifteen-page site with a catalogue across six categories, a quote request for each category, a page of federal registrations, and quotations delivered by email. Generated by a static-site builder I wrote in Python.</p>
+            <p class="row-stack">HTML, CSS, JavaScript, Python, Vercel</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://favdavcon-website.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe/favdavcon-website" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">07</p>
+          <div>
+            <h3>Big Mama Gabriel Restaurant</h3>
+            <p class="row-type">Client work, restaurant in Abuja</p>
+          </div>
+          <div class="row-body">
+            <p>A menu site where every dish opens a pre-filled WhatsApp order. It also covers a package deal, catering requests, opening hours and a map link. There is no backend, so the owner has nothing to maintain.</p>
+            <p class="row-stack">HTML, CSS, JavaScript, WhatsApp, Vercel</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://big-mama-restaurant-two.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe/big-mama-restaurant" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+
+        <article class="row">
+          <p class="row-num">08</p>
+          <div>
+            <h3>ÈKÓ</h3>
+            <p class="row-type">Online store, Lagos streetwear</p>
+          </div>
+          <div class="row-body">
+            <p>A storefront with category filters, size selection, a cart that survives page reloads, delivery fees worked out in the cart, and a demo checkout. Every product image is hand-drawn inline SVG.</p>
+            <p class="row-stack">React 19, Vite, CSS custom properties, SVG, localStorage, Vercel</p>
+          </div>
+          <p class="row-links">
+            <a class="link" href="https://eko-store-teal.vercel.app" target="_blank" rel="noopener">Live site</a>
+            <a class="link" href="https://github.com/IfElseexe/eko-store" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt on-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono">02 Skills</span>
+        <h2>What I use, grouped by the job it does.</h2>
+      </div>
+      <dl class="skills">
+        <div class="skill-row"><dt>Languages</dt><dd>JavaScript, TypeScript, Python, C++, SQL, Bash</dd></div>
+        <div class="skill-row"><dt>Front end</dt><dd>React, Next.js, React Native, Expo, Tailwind CSS, HTML and CSS</dd></div>
+        <div class="skill-row"><dt>Back end</dt><dd>Node.js, Express, FastAPI, Flask, REST, GraphQL</dd></div>
+        <div class="skill-row"><dt>Data</dt><dd>MongoDB, PostgreSQL, Supabase, Redis, Firebase</dd></div>
+        <div class="skill-row"><dt>Machine learning</dt><dd>LLM integration, RAG, prompt engineering, OpenAI API, Anthropic API, Groq, Hugging Face, TensorFlow, PyTorch, XGBoost, scikit-learn, SMOTE, computer vision, ViT</dd></div>
+        <div class="skill-row"><dt>Deployment</dt><dd>Docker, GitHub Actions, CI/CD, Vercel, Render, AWS, Linux, Nginx</dd></div>
+        <div class="skill-row"><dt>Embedded</dt><dd>ESP32, Arduino, MQTT, DHT22, BMP280, C++ firmware</dd></div>
+        <div class="skill-row"><dt>Practice</dt><dd>Git, Agile and Scrum, system design, API design, unit testing, Figma, Postman</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="about" class="section on-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono">03 About</span>
+        <h2>Four years from exercises to systems people use.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I studied Software Engineering at Bowen University in Iwo and graduated in 2026. Over those four years I moved from classroom exercises to things that run for real users: a sensor network, a fraud model, a mobile app, and websites for businesses in Abuja.</p>
+          <p>My final year project was the ESP32 weather station. I wrote the firmware in C++, the backend in Node.js and the dashboard in Next.js, then defended it. In the same semester I built or helped build three more projects for classmates.</p>
+          <p>I work across the stack, from firmware to the deployed site, and I put everything on the public internet so it can be checked.</p>
         </div>
-        <div class="card-info-row">
-          <div class="card-icon-wrap" style="width:26px;height:26px;border-radius:6px;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+        <dl class="facts">
+          <div><dt class="mono">Education</dt><dd>B.Sc. Software Engineering, Bowen University, Iwo, 2022 to 2026</dd></div>
+          <div><dt class="mono">Location</dt><dd>Lagos, Nigeria. Open to remote work and relocation.</dd></div>
+          <div><dt class="mono">Focus</dt><dd>Web applications, machine learning, IoT</dd></div>
+          <div><dt class="mono">Reply time</dt><dd>Usually within 24 hours</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt on-paper">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="mono">04 Contact</span>
+        <h2>Hiring, or have a site to build? Write to me.</h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <a class="contact-email link" href="mailto:ajibadetoluwa806@gmail.com">ajibadetoluwa806@gmail.com</a>
+          <p>I am looking for a graduate or junior software role, and I take freelance projects. Send a short note about the work and I will reply with questions or a plan.</p>
+          <div class="contact-links">
+            <a class="btn btn-solid" href="mailto:ajibadetoluwa806@gmail.com">Send an email</a>
+            <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+            <a class="link" href="https://www.linkedin.com/in/ajibade-emmanuel-a4016b423" target="_blank" rel="noopener">LinkedIn</a>
           </div>
-          ajibadetoluwa806@gmail.com
         </div>
-        <div class="card-info-row">
-          <div class="card-icon-wrap" style="width:26px;height:26px;border-radius:6px;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          </div>
-          github.com/IfElseexe
+        <div>
+          <span class="mono roles-title">Open to</span>
+          <ul class="roles">
+            <li>Full-time software engineering roles</li>
+            <li>Freelance and contract work</li>
+            <li>AI and machine learning positions</li>
+            <li>Remote teams</li>
+          </ul>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<!-- SKILLS -->
-<section id="skills" class="section section-alt">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow"><span class="eyebrow-line"></span>Expertise</div>
-      <h2 class="section-title">Skills & Technologies</h2>
-      <p class="section-desc">A wide stack built across real deployed projects, not tutorials.</p>
-    </div>
-
-    <div class="skills-layout">
-      <div class="skills-sidebar reveal">
-        <p class="skills-sidebar-title">Categories</p>
-        <div class="skill-category-list">
-          <button class="skill-cat-btn active">
-            <span class="cat-dot" style="background: var(--accent);"></span> All
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: #6366f1;"></span> Languages
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: var(--green);"></span> Frontend
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: var(--gold);"></span> Backend
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: var(--coral);"></span> AI / ML
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: var(--purple);"></span> Cloud & DevOps
-          </button>
-          <button class="skill-cat-btn">
-            <span class="cat-dot" style="background: #06b6d4;"></span> IoT
-          </button>
-        </div>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <p class="skill-card-label" style="color: #6366f1;">Languages</p>
-          <div class="skill-tags">
-            <span class="skill-tag">JavaScript</span><span class="skill-tag">TypeScript</span>
-            <span class="skill-tag">Python</span><span class="skill-tag">C++</span>
-            <span class="skill-tag">SQL</span><span class="skill-tag">Bash</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.05s">
-          <p class="skill-card-label" style="color: var(--green);">Frontend</p>
-          <div class="skill-tags">
-            <span class="skill-tag">React</span><span class="skill-tag">Next.js</span>
-            <span class="skill-tag">React Native</span><span class="skill-tag">Expo</span>
-            <span class="skill-tag">Tailwind CSS</span><span class="skill-tag">HTML/CSS</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.10s">
-          <p class="skill-card-label" style="color: var(--gold);">Backend</p>
-          <div class="skill-tags">
-            <span class="skill-tag">Node.js</span><span class="skill-tag">Express</span>
-            <span class="skill-tag">FastAPI</span><span class="skill-tag">Flask</span>
-            <span class="skill-tag">REST APIs</span><span class="skill-tag">GraphQL</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.15s">
-          <p class="skill-card-label" style="color: #0891b2;">Databases</p>
-          <div class="skill-tags">
-            <span class="skill-tag">MongoDB</span><span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">Supabase</span><span class="skill-tag">Redis</span>
-            <span class="skill-tag">Firebase</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.20s">
-          <p class="skill-card-label" style="color: var(--coral);">AI / ML</p>
-          <div class="skill-tags">
-            <span class="skill-tag">LLM Integration</span><span class="skill-tag">RAG</span>
-            <span class="skill-tag">Prompt Engineering</span><span class="skill-tag">OpenAI API</span>
-            <span class="skill-tag">Anthropic API</span><span class="skill-tag">Groq</span>
-            <span class="skill-tag">Hugging Face</span><span class="skill-tag">TensorFlow</span>
-            <span class="skill-tag">PyTorch</span><span class="skill-tag">XGBoost</span>
-            <span class="skill-tag">scikit-learn</span><span class="skill-tag">SMOTE</span>
-            <span class="skill-tag">Computer Vision</span><span class="skill-tag">ViT</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.25s">
-          <p class="skill-card-label" style="color: var(--purple);">Cloud & DevOps</p>
-          <div class="skill-tags">
-            <span class="skill-tag">Docker</span><span class="skill-tag">GitHub Actions</span>
-            <span class="skill-tag">CI/CD</span><span class="skill-tag">Vercel</span>
-            <span class="skill-tag">Render</span><span class="skill-tag">AWS</span>
-            <span class="skill-tag">Linux</span><span class="skill-tag">Nginx</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.30s">
-          <p class="skill-card-label" style="color: #06b6d4;">IoT & Embedded</p>
-          <div class="skill-tags">
-            <span class="skill-tag">ESP32</span><span class="skill-tag">Arduino</span>
-            <span class="skill-tag">MQTT</span><span class="skill-tag">DHT22</span>
-            <span class="skill-tag">BMP280</span><span class="skill-tag">C++ Firmware</span>
-          </div>
-        </div>
-        <div class="skill-card reveal" style="transition-delay:0.35s">
-          <p class="skill-card-label" style="color: var(--text-secondary);">Tools & Practices</p>
-          <div class="skill-tags">
-            <span class="skill-tag">Git</span><span class="skill-tag">Agile / Scrum</span>
-            <span class="skill-tag">System Design</span><span class="skill-tag">API Design</span>
-            <span class="skill-tag">Unit Testing</span><span class="skill-tag">Figma</span>
-            <span class="skill-tag">Postman</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow"><span class="eyebrow-line"></span>Portfolio</div>
-      <h2 class="section-title">Projects</h2>
-      <p class="section-desc">Real software, live on the internet. Not tutorials, actual deployed systems.</p>
-    </div>
-
-    <div class="projects-grid">
-
-      <!-- IoT Weather -->
-      <div class="project-card iot reveal">
-        <div class="preview-bg preview-grad-a"></div>
-        <div class="project-header">
-          <span class="project-type type-iot">IoT · Final Year Project</span>
-          <div class="project-links-top">
-            <a href="https://weather-station-nu.vercel.app" target="_blank" class="icon-btn" title="Live demo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">IoT Weather Monitoring System</h3>
-        <p class="project-desc">
-          End-to-end IoT platform with an ESP32 hardware node (DHT22 temp/humidity, BMP280 pressure, rain sensors) 
-          streaming live data to a Next.js dashboard. Includes Open-Meteo API fallback when physical sensors are offline. 
-          Fully deployed and defended as final year project.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">Next.js</span><span class="stack-pill">Node.js</span>
-          <span class="stack-pill">MongoDB</span><span class="stack-pill">ESP32</span>
-          <span class="stack-pill">C++</span><span class="stack-pill">Vercel</span>
-          <span class="stack-pill">Render</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://weather-station-nu.vercel.app" target="_blank" class="project-link-btn link-primary">Live Demo ↗</a>
-          <a href="https://github.com/IfElseexe" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- NaijaFactCheck -->
-      <div class="project-card ai-nlp reveal" style="transition-delay:0.08s">
-        <div class="project-header">
-          <span class="project-type type-ai">AI · Fake News Detection</span>
-          <div class="project-links-top">
-            <a href="https://naijafactcheck-lilac.vercel.app/" target="_blank" class="icon-btn" title="Live demo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">NaijaFactCheck</h3>
-        <p class="project-desc">
-          AI-powered fake news detection platform built for the Nigerian media landscape. 
-          Uses Groq's Llama 3.1 for deep claim analysis, real-time source verification via DuckDuckGo, 
-          and Supabase for authentication and data storage.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">FastAPI</span><span class="stack-pill">React</span>
-          <span class="stack-pill">Groq Llama 3.1</span><span class="stack-pill">Supabase</span>
-          <span class="stack-pill">DuckDuckGo API</span><span class="stack-pill">Python</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://naijafactcheck-lilac.vercel.app/" target="_blank" class="project-link-btn link-primary">Live Demo ↗</a>
-          <a href="https://github.com/IfElseexe" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- Fraud Detection -->
-      <div class="project-card fintech reveal" style="transition-delay:0.12s">
-        <div class="project-header">
-          <span class="project-type type-fin">AI · FinTech</span>
-          <div class="project-links-top">
-            <a href="https://fraud-detection-sooty.vercel.app" target="_blank" class="icon-btn" title="Live demo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">Fraud Detection System</h3>
-        <p class="project-desc">
-          ML-powered financial fraud detection app trained on a Kaggle dataset using XGBoost with SMOTE 
-          oversampling to handle class imbalance. Achieved an exceptional ROC-AUC score of 0.9971. 
-          Flask API backend, React frontend, both fully deployed.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">XGBoost</span><span class="stack-pill">SMOTE</span>
-          <span class="stack-pill">Flask</span><span class="stack-pill">React</span>
-          <span class="stack-pill">Python</span><span class="stack-pill">Render</span>
-          <span class="stack-pill">Vercel</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://fraud-detection-sooty.vercel.app" target="_blank" class="project-link-btn link-primary">Live Demo ↗</a>
-          <a href="https://github.com/IfElseexe" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- Skincare App -->
-      <div class="project-card mobile reveal" style="transition-delay:0.16s">
-        <div class="preview-bg preview-grad-p"></div>
-        <div class="project-header">
-          <span class="project-type type-mobile">Mobile · AI · Android</span>
-          <div class="project-links-top">
-            <a href="https://expo.dev/accounts/emmanuel_codes22/projects/SkinCareApp/builds/63cd313d-649f-49f5-8c60-276397ddb3be" target="_blank" class="icon-btn" title="Download on Expo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">AI Skincare App</h3>
-        <p class="project-desc">
-          AI-driven skincare e-commerce mobile app that analyses your skin type using a CNN computer vision model 
-          and recommends personalised products. Built with React Native/Expo, FastAPI backend, and Supabase. 
-          Available for Android download.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">React Native</span><span class="stack-pill">Expo</span>
-          <span class="stack-pill">FastAPI</span><span class="stack-pill">Supabase</span>
-          <span class="stack-pill">CNN</span><span class="stack-pill">Python</span>
-          <span class="stack-pill">Android</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://expo.dev/accounts/emmanuel_codes22/projects/SkinCareApp/builds/63cd313d-649f-49f5-8c60-276397ddb3be" target="_blank" class="project-link-btn link-primary">Download APK ↗</a>
-          <a href="https://github.com/IfElseexe" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- ÈKÓ Streetwear Store -->
-      <div class="project-card ecom reveal" style="transition-delay:0.2s">
-        <div class="preview-bg" style="background-image:url(assets/prev-eko.webp)"></div>
-        <div class="project-header">
-          <span class="project-type type-ecom">E-Commerce · Web</span>
-          <div class="project-links-top">
-            <a href="https://eko-store-teal.vercel.app" target="_blank" class="icon-btn" title="Live demo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">ÈKÓ, Lagos Streetwear Store</h3>
-        <p class="project-desc">
-          Fashion e-commerce storefront for a Lagos streetwear brand. Product catalog with category 
-          filtering, size selection, persistent cart with delivery-fee logic, and a demo checkout flow, 
-          all product imagery hand-drawn as inline SVG, with a custom danfo-yellow design system. Fully deployed.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">React 19</span><span class="stack-pill">Vite</span>
-          <span class="stack-pill">CSS Custom Properties</span><span class="stack-pill">SVG</span>
-          <span class="stack-pill">localStorage</span><span class="stack-pill">Vercel</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://eko-store-teal.vercel.app" target="_blank" class="project-link-btn link-primary">Live Demo ↗</a>
-          <a href="https://github.com/IfElseexe/eko-store" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- Big Mama Gabriel Restaurant -->
-      <div class="project-card rest reveal" style="transition-delay:0.25s">
-        <div class="preview-bg" style="background-image:url(https://commons.wikimedia.org/wiki/Special:FilePath/JOLLOF_RICE_WITH_CHICKEN.jpg?width=700)"></div>
-        <div class="project-header">
-          <span class="project-type type-rest">Client Work · Restaurant</span>
-          <div class="project-links-top">
-            <a href="https://big-mama-restaurant-two.vercel.app" target="_blank" class="icon-btn" title="Live site">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">Big Mama Gabriel Restaurant</h3>
-        <p class="project-desc">
-          Business website for a restaurant in Abuja. Full menu with per-dish WhatsApp ordering, every 
-          item opens a pre-filled order message, plus a package-deal highlight, catering/special orders 
-          section, opening hours and Google Maps location. Zero-backend architecture a small business can run forever.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">HTML/CSS/JS</span><span class="stack-pill">WhatsApp API</span>
-          <span class="stack-pill">Responsive Design</span><span class="stack-pill">Vercel</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://big-mama-restaurant-two.vercel.app" target="_blank" class="project-link-btn link-primary">Live Site ↗</a>
-          <a href="https://github.com/IfElseexe/big-mama-restaurant" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-      <!-- Fadacon and CG Chambers -->
-      <div class="project-card law reveal" style="transition-delay:0.3s">
-        <div class="preview-bg" style="background-image:url(assets/prev-fadacon.webp)"></div>
-        <div class="project-header">
-          <span class="project-type type-law">Client Work · Law Firm</span>
-          <div class="project-links-top">
-            <a href="https://fadaconchambers.vercel.app" target="_blank" class="icon-btn" title="Live site">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">Fadacon and CG Chambers</h3>
-        <p class="project-desc">
-          Corporate website for an Abuja law firm. Navy-and-gold editorial design with a confidential 
-          client enquiry flow: visitors describe their legal matter (land agreement, litigation, change of 
-          ownership) and it's delivered as a structured message to the firm's WhatsApp or email. Fully responsive 
-          with a mobile consultation bar.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">HTML/CSS/JS</span><span class="stack-pill">UI/UX Design</span>
-          <span class="stack-pill">WhatsApp API</span><span class="stack-pill">Vercel</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://fadaconchambers.vercel.app" target="_blank" class="project-link-btn link-primary">Live Site ↗</a>
-          <a href="https://github.com/IfElseexe/fadacon-chambers" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-
-      <!-- FAVDAVCON Corporate Website -->
-      <div class="project-card def reveal" style="transition-delay:0.35s">
-        <div class="preview-bg" style="background-image:url(assets/prev-favdavcon.webp)"></div>
-        <div class="project-header">
-          <span class="project-type type-def">Client Work · Corporate Supply</span>
-          <div class="project-links-top">
-            <a href="https://favdavcon-website.vercel.app" target="_blank" class="icon-btn" title="Live site">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-        <h3 class="project-name">FAVDAVCON &amp; CG Nig Ltd</h3>
-        <p class="project-desc">
-          15-page corporate website for an Abuja military and corporate supply company. Product catalog 
-          across six categories with per-category quote requests, a federal registrations showcase, 
-          leadership profile, and an email-delivered quotation system. Generated from a custom Python 
-          static-site builder.
-        </p>
-        <div class="project-stack">
-          <span class="stack-pill">HTML/CSS/JS</span><span class="stack-pill">Python Generator</span>
-          <span class="stack-pill">Multi-page Architecture</span><span class="stack-pill">Vercel</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://favdavcon-website.vercel.app" target="_blank" class="project-link-btn link-primary">Live Site ↗</a>
-          <a href="https://github.com/IfElseexe/favdavcon-website" target="_blank" class="project-link-btn link-ghost">GitHub ↗</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="section section-alt">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow"><span class="eyebrow-line"></span>Background</div>
-      <h2 class="section-title">About Me</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>
-          I'm a <span class="about-highlight">Software Engineering graduate from Bowen University, Iwo</span>, 
-          class of 2026. Over four years I've gone from learning how to code to building and deploying full 
-          production systems: IoT sensor networks, AI-powered web platforms, fraud detection models, and 
-          cross-platform mobile apps.
-        </p>
-        <p>
-          My final year project was an <span class="about-highlight">end-to-end IoT Weather Monitoring System</span>, 
-          custom ESP32 hardware, C++ firmware, a Node.js backend, and a Next.js dashboard, all live and defended 
-          successfully. I also built or contributed to three other deployed projects for classmates during the same semester.
-        </p>
-        <p>
-          I'm comfortable across the entire stack: firmware in C++, Python ML pipelines, 
-          Node.js/FastAPI backends, React/Next.js frontends, and cloud deployment. 
-          I don't just build for demos, I build things that actually work.
-        </p>
-        <div class="availability-badge">
-          <span class="avail-dot"></span>
-          Available for full-time roles, freelance & contracts
-        </div>
-      </div>
-      <div class="about-cards reveal" style="transition-delay:0.12s;">
-        <div class="info-card">
-          <p class="info-card-label">Education</p>
-          <p class="info-card-value">B.Sc. Software Engineering</p>
-          <p class="info-card-sub">Bowen University, Iwo · 2022 – 2026</p>
-        </div>
-        <div class="info-card">
-          <p class="info-card-label">Location</p>
-          <p class="info-card-value">Lagos, Nigeria</p>
-          <p class="info-card-sub">Open to remote · Open to relocation</p>
-        </div>
-        <div class="info-card">
-          <p class="info-card-label">Focus Areas</p>
-          <p class="info-card-value">AI/ML · Full-Stack · IoT</p>
-          <p class="info-card-sub">Mobile development · Systems design</p>
-        </div>
-        <div class="info-card">
-          <p class="info-card-label">Contact</p>
-          <p class="info-card-value">ajibadetoluwa806@gmail.com</p>
-          <p class="info-card-sub">Usually responds within 24 hours</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow"><span class="eyebrow-line"></span>Let's Talk</div>
-      <h2 class="section-title">Get In Touch</h2>
-    </div>
-    <div class="contact-grid">
-      <div class="reveal">
-        <p class="contact-intro">
-          Whether it's a job, freelance contract, a collaboration, or just to connect, 
-          I'm open. Pick any channel below, I respond fast.
-        </p>
-        <div class="contact-methods">
-          <a href="mailto:ajibadetoluwa806@gmail.com" class="contact-row">
-            <div class="contact-icon-wrap ci-blue">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-            </div>
-            <div>
-              <p class="contact-label">Email</p>
-              <p class="contact-value">ajibadetoluwa806@gmail.com</p>
-            </div>
-          </a>
-          <a href="https://github.com/IfElseexe" target="_blank" class="contact-row">
-            <div class="contact-icon-wrap ci-gray">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </div>
-            <div>
-              <p class="contact-label">GitHub</p>
-              <p class="contact-value">github.com/IfElseexe</p>
-            </div>
-          </a>
-          <a href="https://www.linkedin.com/in/ajibade-emmanuel-a4016b423" target="_blank" rel="noopener" class="contact-row">
-            <div class="contact-icon-wrap ci-linkedin">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </div>
-            <div>
-              <p class="contact-label">LinkedIn</p>
-              <p class="contact-value">Connect with me</p>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <div class="open-card reveal" style="transition-delay:0.12s">
-        <div class="open-card-tag">
-          <span class="avail-dot"></span> Currently available
-        </div>
-        <h3>Looking for the right opportunity</h3>
-        <p>I'm actively looking for roles where I can build real things and grow fast. Open to:</p>
-        <div class="open-card-list">
-          <div class="open-card-item">
-            <div class="check-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-            </div>
-            Full-time Software Engineering roles
-          </div>
-          <div class="open-card-item">
-            <div class="check-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-            </div>
-            Freelance & contract work
-          </div>
-          <div class="open-card-item">
-            <div class="check-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-            </div>
-            AI / ML engineering positions
-          </div>
-          <div class="open-card-item">
-            <div class="check-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-            </div>
-            Remote-first teams
-          </div>
-        </div>
-        <a href="mailto:ajibadetoluwa806@gmail.com" class="open-cta">Send me an email ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
+<footer class="site-footer">
+  <div class="wrap footer-inner">
     <div>
       <p class="footer-name">Ajibade Emmanuel Tioluwaniemi</p>
-      <p class="footer-sub">Software Engineer · Lagos, Nigeria · 2026</p>
+      <p class="footer-sub">Software engineer. Lagos, Nigeria. 2026.</p>
     </div>
     <div class="footer-links">
-      <a href="https://github.com/IfElseexe" target="_blank" class="footer-link">GitHub</a>
-      <a href="mailto:ajibadetoluwa806@gmail.com" class="footer-link">Email</a>
+      <a href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ajibade-emmanuel-a4016b423" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:ajibadetoluwa806@gmail.com">Email</a>
     </div>
   </div>
 </footer>
-
-<script>
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
-<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat with me on WhatsApp">
-  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.9 1 4 1.6 4.7 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm6.6 16.9c-.3.8-1.6 1.5-2.3 1.6-.6.1-1.3.2-3.7-.8-3.1-1.3-5.1-4.4-5.3-4.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5l1 2.5c.1.2.1.4 0 .6l-.4.7-.6.6c-.2.2-.4.4-.2.7.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.1.8-.1l1.3-1.5c.3-.3.5-.2.8-.1l2.4 1.1c.4.2.6.3.7.5.1.1.1.8-.2 1.6z"/></svg>
-</a>
-<script>
-const WHATSAPP_NUMBER = "2347062723107";
-if(WHATSAPP_NUMBER){const w=document.getElementById('waFloat');w.href="https://wa.me/"+WHATSAPP_NUMBER+"?text=Hi%20Emmanuel!%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk.";w.classList.add('show');}
-</script>
 </body>
 </html>
