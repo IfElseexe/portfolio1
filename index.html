@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ajibade Emmanuel | Software Engineer in Lagos</title>
-<meta name="description" content="Ajibade Emmanuel Tioluwaniemi is a software engineer in Lagos. B.Sc. Software Engineering, Bowen University, 2026. Web applications, machine learning, IoT and ERP systems, with ten projects online." />
+<meta name="description" content="Ajibade Emmanuel (Lalo) is a software engineer in Lagos who builds websites, web apps and business systems." />
 <meta name="theme-color" content="#41030e" />
 <meta property="og:title" content="Ajibade Emmanuel | Software Engineer in Lagos" />
 <meta property="og:description" content="Web applications, machine learning, IoT and ERP systems. Ten projects, five of them for clients." />
@@ -13,269 +13,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<style>
-/* Tokens. One spacing scale, used everywhere. */
-:root {
-  --s1: 4px;
-  --s2: 8px;
-  --s3: 16px;
-  --s4: 24px;
-  --s5: 32px;
-  --s6: 48px;
-  --s7: 64px;
-  --s8: 96px;
-
-  --gutter: var(--s4);
-
-  --deep: #41030e;
-  --deep-line: #5e1827;
-  --grid: #86505a;
-  --burgundy: #7a1226;
-  --navy: #14132a;
-  --teal: #09445a;
-  --brass: #d6ae5a;
-  --cream: #f6efe6;
-  --cream-soft: #d8c9bb;
-  --paper: #f7f3ee;
-  --paper-alt: #ede6dc;
-  --card: #fffdfa;
-  --ink: #17110f;
-  --muted: #564d46;
-  --line: #d3c9bc;
-
-  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-
-  --wrap: 1120px;
-  --header-h: 64px;
-}
-@media (min-width: 860px) { :root { --gutter: var(--s6); } }
-
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 1.0625rem;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0; }
-ul { list-style: none; }
-a { color: inherit; }
-img { display: block; max-width: 100%; height: auto; }
-
-:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
-.on-paper :focus-visible { outline-color: var(--burgundy); }
-
-.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
-
-.skip {
-  position: absolute; left: var(--s3); top: -80px; z-index: 50;
-  background: var(--brass); color: var(--deep); padding: var(--s2) var(--s3); font-weight: 600;
-}
-.skip:focus { top: var(--s3); }
-
-.mono {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-/* Header */
-.site-header {
-  position: sticky; top: 0; z-index: 20;
-  height: var(--header-h);
-  background: var(--deep);
-  border-bottom: 1px solid var(--deep-line);
-  color: var(--cream);
-}
-.site-header .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--s4); }
-.brand { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; text-decoration: none; letter-spacing: -0.01em; }
-.site-nav { display: flex; align-items: center; gap: var(--s4); }
-.site-nav a { text-decoration: none; font-size: 0.9375rem; font-weight: 500; color: var(--cream-soft); padding: var(--s2) 0; border-bottom: 2px solid transparent; }
-.site-nav a:hover { color: var(--cream); border-bottom-color: var(--brass); }
-.site-nav sup { font-family: var(--font-mono); font-size: 0.6875rem; color: var(--brass); margin-left: var(--s1); }
-@media (max-width: 599px) { .site-nav .opt { display: none; } }
-
-/* Buttons: colour swap on hover, no fading */
-.btn {
-  display: inline-block;
-  padding: var(--s3) var(--s4);
-  font-family: var(--font-body); font-size: 1rem; font-weight: 600; line-height: 1;
-  text-decoration: none;
-  border: 2px solid transparent; border-radius: 4px;
-  cursor: pointer;
-}
-.btn-solid { background: var(--burgundy); color: var(--cream); border-color: var(--burgundy); }
-.btn-solid:hover { background: var(--ink); border-color: var(--ink); }
-
-/* Hero: portrait fills the panel, text and cards sit on top of it */
-.hero { position: relative; background: var(--deep); color: var(--cream); overflow: hidden; height: clamp(36rem, calc(100svh - var(--header-h)), 52rem); }
-.hero-bg, .hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hero-bg img { object-fit: cover; object-position: 50% 8%; }
-.hero-inner { position: relative; z-index: 2; height: 100%; }
-.lines { position: absolute; top: var(--s5); bottom: var(--s5); left: var(--gutter); right: var(--gutter); z-index: 1; pointer-events: none; }
-.lines .v, .lines .h { position: absolute; background: var(--grid); }
-.lines .v { top: 0; bottom: 0; width: 1px; }
-.lines .h { left: 0; right: 0; height: 1px; }
-.lines .p { position: absolute; width: 11px; height: 11px; transform: translate(-50%, -50%); }
-.lines .p::before, .lines .p::after { content: ""; position: absolute; background: var(--cream-soft); }
-.lines .p::before { left: 0; right: 0; top: 5px; height: 1px; }
-.lines .p::after { top: 0; bottom: 0; left: 5px; width: 1px; }
-
-.hero-tag {
-  position: absolute; z-index: 2; top: var(--s6); left: calc(var(--gutter) + var(--s3)); right: calc(var(--gutter) + var(--s3));
-  max-width: 17rem;
-  font-size: 0.8125rem; font-weight: 500; line-height: 1.5; letter-spacing: 0.04em; text-transform: uppercase;
-  color: var(--cream);
-}
-.hero-name { position: absolute; z-index: 2; left: calc(var(--gutter) + var(--s3)); bottom: calc(var(--s8) + var(--s6)); }
-.hero-year { font-size: 1rem; font-weight: 500; margin-bottom: var(--s1); }
-.hero h1 { margin: 0; line-height: 0.9; }
-.name-big {
-  display: block;
-  font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em;
-  font-size: clamp(3.25rem, 17vw, 8rem);
-  color: var(--cream);
-}
-.name-rest {
-  display: block; margin-top: var(--s3);
-  font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--cream);
-}
-
-.talk-card {
-  position: absolute; z-index: 2; bottom: var(--s5); left: var(--gutter); right: var(--gutter);
-  display: flex; align-items: center; gap: var(--s3);
-  background: var(--navy); color: var(--cream);
-  padding: var(--s2); border-radius: 4px; text-decoration: none;
-}
-.talk-card img { width: 4rem; height: 5rem; object-fit: cover; object-position: 50% 14%; flex: none; }
-.talk-card .t-label { font-size: 0.8125rem; color: var(--cream-soft); }
-.talk-card .t-name { font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; line-height: 1.2; }
-.talk-card .t-role { font-size: 0.8125rem; color: var(--cream-soft); }
-.talk-card .t-go { margin-left: auto; flex: none; width: 3rem; height: 3rem; display: flex; align-items: center; justify-content: center; background: var(--cream); color: var(--navy); font-size: 1.25rem; font-weight: 600; border-radius: 2px; }
-.talk-card:hover .t-go { background: var(--brass); }
-
-.preview-card { display: none; }
-
-@media (min-width: 860px) {
-  .hero-tag { top: 24%; }
-  .hero-name { bottom: var(--s7); }
-  .talk-card { left: auto; width: 21rem; right: calc(var(--gutter) + var(--s3)); bottom: var(--s7); }
-  .preview-card {
-    display: block; position: absolute; z-index: 2; top: 30%; right: calc(var(--gutter) + var(--s3)); width: 14rem;
-    background: #ffffff; color: var(--ink); padding: var(--s2); border-radius: 4px; text-decoration: none;
-  }
-  .preview-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-  .preview-card .p-cap { display: flex; justify-content: space-between; gap: var(--s2); padding: var(--s2) var(--s1) var(--s1); font-size: 0.8125rem; font-weight: 600; }
-  .preview-card .p-cap span:last-child { font-weight: 400; color: var(--muted); }
-  .preview-card:hover { background: var(--brass); }
-}
-
-/* Sections */
-.section { padding: var(--s7) 0; }
-@media (min-width: 860px) { .section { padding: var(--s8) 0; } }
-.section.alt { background: var(--paper-alt); }
-.section-head { margin-bottom: var(--s6); }
-.section-head .mono { color: var(--burgundy); display: block; margin-bottom: var(--s2); }
-.section-head h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.875rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; max-width: 26ch; }
-section[id] { scroll-margin-top: var(--header-h); }
-.card[id] { scroll-margin-top: calc(var(--header-h) + var(--s3)); }
-
-/* Work: project cards with a preview on top */
-.group-title { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; padding-bottom: var(--s3); margin-bottom: var(--s5); border-bottom: 2px solid var(--ink); }
-.group + .group { margin-top: var(--s7); }
-.cards { display: grid; grid-template-columns: 1fr; gap: var(--s5); }
-@media (min-width: 860px) { .cards { grid-template-columns: 1fr 1fr; gap: var(--s6) var(--s5); } }
-.card { display: flex; flex-direction: column; gap: var(--s3); background: var(--card); border: 1px solid var(--line); padding: var(--s3); }
-.card:hover { border-color: var(--ink); }
-.shot { aspect-ratio: 3 / 2; overflow: hidden; background: var(--deep); }
-.shot img { width: 100%; height: 100%; object-fit: cover; }
-.cover { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: var(--s4); }
-.cover-mark { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.9; font-size: clamp(2.5rem, 9vw, 4.25rem); }
-.cover-kind { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
-.cover-teal { background: var(--teal); color: var(--cream); }
-.cover-navy { background: var(--navy); color: var(--cream); }
-.cover-brass { background: var(--brass); color: var(--ink); }
-.cover-burgundy { background: var(--burgundy); color: var(--cream); }
-.cover-deep { background: var(--deep); color: var(--cream); }
-.cover-ink { background: var(--ink); color: var(--cream); }
-.cover-sand { background: var(--paper-alt); color: var(--ink); }
-.cover-clay { background: var(--cream-soft); color: var(--ink); }
-.card-cap { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); }
-.card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.01em; }
-.card-num { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--muted); flex: none; }
-.card-type { font-size: 0.9375rem; color: var(--burgundy); font-weight: 600; margin-top: calc(var(--s1) * -2); }
-.card-stack { font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.6; color: var(--muted); }
-.card-links { display: flex; flex-wrap: wrap; gap: var(--s4); margin-top: auto; padding-top: var(--s2); }
-.card-note { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--muted); }
-.link {
-  font-weight: 600; color: var(--burgundy);
-  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px;
-}
-.link:hover { color: var(--ink); text-decoration-thickness: 4px; }
-
-/* Skills */
-.skills { border-top: 2px solid var(--ink); }
-.skill-row { display: grid; grid-template-columns: 1fr; gap: var(--s1); padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
-.skill-row dt { font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; }
-.skill-row dd { color: var(--muted); }
-@media (min-width: 860px) {
-  .skill-row { grid-template-columns: 14rem 1fr; gap: var(--s4); padding: var(--s4) 0; }
-}
-
-/* About */
-.about-grid { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
-.about-text p + p { margin-top: var(--s3); }
-.about-text { max-width: 38rem; }
-.facts { border-top: 2px solid var(--ink); }
-.facts div { padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
-.facts dt { color: var(--burgundy); margin-bottom: var(--s1); }
-.facts dd { font-weight: 500; }
-@media (min-width: 860px) { .about-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--s7); } }
-
-/* Contact */
-.contact-grid { display: grid; grid-template-columns: 1fr; gap: var(--s6); }
-.contact-email { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 5vw, 2.25rem); letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; display: inline-block; margin-bottom: var(--s4); }
-.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4); margin-top: var(--s4); }
-.roles { border-top: 2px solid var(--ink); }
-.roles li { padding: var(--s3) 0; border-bottom: 1px solid var(--line); font-weight: 500; }
-.roles-title { margin-bottom: var(--s3); color: var(--burgundy); display: block; }
-@media (min-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--s7); } }
-
-/* Footer */
-.site-footer { background: var(--navy); color: var(--cream); padding: var(--s6) 0; }
-.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s4); align-items: flex-end; }
-.footer-name { font-family: var(--font-display); font-weight: 700; font-size: 1.125rem; }
-.footer-sub { color: var(--cream-soft); font-size: 0.9375rem; }
-.footer-links { display: flex; gap: var(--s4); }
-.footer-links a { color: var(--cream); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.footer-links a:hover { color: var(--brass); text-decoration-thickness: 4px; }
-</style>
+<link rel="stylesheet" href="assets/style.css" />
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">Ajibade Emmanuel</a>
+    <a class="brand" href="index.html">Ajibade<span> Emmanuel</span></a>
     <nav class="site-nav" aria-label="Primary">
-      <a href="#work">Work<sup>10</sup></a>
-      <a class="opt" href="#skills">Skills</a>
-      <a class="opt" href="#about">About</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
       <a href="#contact">Contact</a>
+      <button class="theme-btn" type="button">Dark</button>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
   <section class="hero" aria-label="Introduction">
     <picture class="hero-bg">
       <source srcset="assets/portrait.webp" type="image/webp" />
@@ -298,7 +57,7 @@ section[id] { scroll-margin-top: var(--header-h); }
 
       <p class="hero-tag">Software engineer in Lagos. Web apps, machine learning and IoT, built and deployed.</p>
 
-      <a class="preview-card" href="#work-fadacon" aria-label="See the Fadacon and CG Chambers project">
+      <a class="preview-card" href="work.html#work-fadacon" aria-label="See the Fadacon and CG Chambers project">
         <img src="assets/prev-fadacon.webp" width="900" height="600" alt="" />
         <span class="p-cap"><span>Fadacon Chambers</span><span>/Website</span></span>
       </a>
@@ -320,208 +79,67 @@ section[id] { scroll-margin-top: var(--header-h); }
     </div>
   </section>
 
-  <section id="work" class="section on-paper">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="mono">01 Work</span>
-        <h2>Ten projects, five of them for clients.</h2>
-      </div>
-
-      <div class="group">
-        <h3 class="group-title">Client work</h3>
-        <div class="cards">
-
-          <article class="card" id="work-matong">
-            <div class="shot" role="img" aria-label="Matong Energy cover">
-              <div class="cover cover-teal"><span class="cover-kind">Website and ERP</span><span class="cover-mark">Matong</span></div>
-            </div>
-            <div class="card-cap"><h3>Matong Energy</h3><span class="card-num">01</span></div>
-            <p class="card-type">Oil and gas services, Nigeria</p>
-            <p>Corporate website for a Nigerian oil and gas services company. It covers engineering, procurement and construction, asset integrity, and offshore and subsea support, with a document centre, a gallery and contact details for the Warri and Port Harcourt offices. Staff sign in to the ERP system I built, which is linked from the site.</p>
-            <p class="card-stack">Corporate website, staff ERP system</p>
-            <p class="card-links"><a class="link" href="https://matongenergy.com" target="_blank" rel="noopener">Live site</a></p>
-          </article>
-
-          <article class="card" id="work-mitchell">
-            <div class="shot" role="img" aria-label="Mitchell School System cover">
-              <div class="cover cover-navy"><span class="cover-kind">School system</span><span class="cover-mark">Mitchell</span></div>
-            </div>
-            <div class="card-cap"><h3>Mitchell School System</h3><span class="card-num">02</span></div>
-            <p class="card-type">School management, Karshi, Abuja</p>
-            <p>A web-based school management system built for a client in Karshi, Abuja.</p>
-            <p class="card-stack">Next.js, Vercel</p>
-            <p class="card-links"><span class="card-note">Demo on request</span></p>
-          </article>
-
-          <article class="card" id="work-fadacon">
-            <div class="shot">
-              <img src="assets/prev-fadacon.webp" width="900" height="600" alt="Office of Fadacon and CG Chambers, a dark wood desk with the firm's name on the wall behind" loading="lazy" />
-            </div>
-            <div class="card-cap"><h3>Fadacon and CG Chambers</h3><span class="card-num">03</span></div>
-            <p class="card-type">Law firm, Abuja</p>
-            <p>Corporate site with an enquiry form where visitors describe their legal matter, such as a land agreement or litigation. It reaches the firm as a structured WhatsApp or email message. Navy and gold, with a consultation bar on mobile.</p>
-            <p class="card-stack">HTML, CSS, JavaScript, WhatsApp, Vercel</p>
-            <p class="card-links">
-              <a class="link" href="https://fadaconchambers.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe/fadacon-chambers" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-favdavcon">
-            <div class="shot">
-              <img src="assets/prev-favdavcon.webp" width="750" height="500" alt="Soldiers on parade, the lead image of the FAVDAVCON website" loading="lazy" />
-            </div>
-            <div class="card-cap"><h3>FAVDAVCON and CG Nig Ltd</h3><span class="card-num">04</span></div>
-            <p class="card-type">Military and corporate supply, Abuja</p>
-            <p>A fifteen-page site with a catalogue across six categories, a quote request for each category, a page of federal registrations, and quotations delivered by email. Generated by a static-site builder I wrote in Python.</p>
-            <p class="card-stack">HTML, CSS, JavaScript, Python, Vercel</p>
-            <p class="card-links">
-              <a class="link" href="https://favdavcon-website.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe/favdavcon-website" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-bigmama">
-            <div class="shot" role="img" aria-label="Big Mama Gabriel Restaurant cover">
-              <div class="cover cover-brass"><span class="cover-kind">Restaurant site</span><span class="cover-mark">Big Mama</span></div>
-            </div>
-            <div class="card-cap"><h3>Big Mama Gabriel Restaurant</h3><span class="card-num">05</span></div>
-            <p class="card-type">Restaurant, Abuja</p>
-            <p>A menu site where every dish opens a pre-filled WhatsApp order. It also covers a package deal, catering requests, opening hours and a map link. There is no backend, so the owner has nothing to maintain.</p>
-            <p class="card-stack">HTML, CSS, JavaScript, WhatsApp, Vercel</p>
-            <p class="card-links">
-              <a class="link" href="https://big-mama-restaurant-two.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe/big-mama-restaurant" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-        </div>
-      </div>
-
-      <div class="group">
-        <h3 class="group-title">Products and research</h3>
-        <div class="cards">
-
-          <article class="card" id="work-naijafactcheck">
-            <div class="shot" role="img" aria-label="NaijaFactCheck cover">
-              <div class="cover cover-burgundy"><span class="cover-kind">Claim verification</span><span class="cover-mark">Naija FactCheck</span></div>
-            </div>
-            <div class="card-cap"><h3>NaijaFactCheck</h3><span class="card-num">06</span></div>
-            <p class="card-type">AI, fake news detection</p>
-            <p>Checks news claims against the web. Groq's Llama 3.1 analyses each claim, DuckDuckGo supplies sources to compare it with, and Supabase handles accounts and saved checks. Built around Nigerian media.</p>
-            <p class="card-stack">FastAPI, React, Groq Llama 3.1, Supabase, DuckDuckGo API, Python</p>
-            <p class="card-links">
-              <a class="link" href="https://naijafactcheck-lilac.vercel.app/" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-fraud">
-            <div class="shot" role="img" aria-label="Fraud Detection System cover">
-              <div class="cover cover-deep"><span class="cover-kind">ROC-AUC 0.9971</span><span class="cover-mark">Fraud</span></div>
-            </div>
-            <div class="card-cap"><h3>Fraud Detection System</h3><span class="card-num">07</span></div>
-            <p class="card-type">Machine learning, fintech</p>
-            <p>An XGBoost classifier trained on a Kaggle transaction dataset, with SMOTE to correct the class imbalance. It reaches a ROC-AUC of 0.9971. A Flask API serves predictions to a React front end.</p>
-            <p class="card-stack">XGBoost, SMOTE, Flask, React, Python, Render, Vercel</p>
-            <p class="card-links">
-              <a class="link" href="https://fraud-detection-sooty.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-iot">
-            <div class="shot" role="img" aria-label="IoT Weather Monitoring System cover">
-              <div class="cover cover-ink"><span class="cover-kind">Final year project</span><span class="cover-mark">ESP32</span></div>
-            </div>
-            <div class="card-cap"><h3>IoT Weather Monitoring System</h3><span class="card-num">08</span></div>
-            <p class="card-type">Hardware and dashboard</p>
-            <p>An ESP32 node reads temperature and humidity (DHT22), pressure (BMP280) and rain, then streams the readings to a Next.js dashboard. When the sensors go offline, the dashboard falls back to Open-Meteo data. Defended and deployed.</p>
-            <p class="card-stack">ESP32, C++, Next.js, Node.js, MongoDB, Vercel, Render</p>
-            <p class="card-links">
-              <a class="link" href="https://weather-station-nu.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-skincare">
-            <div class="shot" role="img" aria-label="AI Skincare App cover">
-              <div class="cover cover-sand"><span class="cover-kind">Android app</span><span class="cover-mark">Skin</span></div>
-            </div>
-            <div class="card-cap"><h3>AI Skincare App</h3><span class="card-num">09</span></div>
-            <p class="card-type">Mobile, Android</p>
-            <p>A skincare shop that classifies your skin type with a CNN computer vision model and recommends products to match. React Native and Expo on the front, FastAPI and Supabase behind it.</p>
-            <p class="card-stack">React Native, Expo, FastAPI, Supabase, CNN, Python</p>
-            <p class="card-links">
-              <a class="link" href="https://expo.dev/accounts/emmanuel_codes22/projects/SkinCareApp/builds/63cd313d-649f-49f5-8c60-276397ddb3be" target="_blank" rel="noopener">Download APK</a>
-              <a class="link" href="https://github.com/IfElseexe" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card" id="work-eko">
-            <div class="shot" role="img" aria-label="ÈKÓ cover">
-              <div class="cover cover-clay"><span class="cover-kind">Online store</span><span class="cover-mark">ÈKÓ</span></div>
-            </div>
-            <div class="card-cap"><h3>ÈKÓ</h3><span class="card-num">10</span></div>
-            <p class="card-type">Online store, Lagos streetwear</p>
-            <p>A storefront with category filters, size selection, a cart that survives page reloads, delivery fees worked out in the cart, and a demo checkout. Every product image is hand-drawn inline SVG.</p>
-            <p class="card-stack">React 19, Vite, CSS custom properties, SVG, localStorage, Vercel</p>
-            <p class="card-links">
-              <a class="link" href="https://eko-store-teal.vercel.app" target="_blank" rel="noopener">Live site</a>
-              <a class="link" href="https://github.com/IfElseexe/eko-store" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-        </div>
+  <section class="section on-paper">
+    <div class="wrap intro">
+      <p>I'm Emmanuel, though most people call me Lalo. I build websites, web apps and business systems, and I run my freelance work as BlackBox Dev.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="work.html">View my work</a>
+        <a class="btn btn-line" href="#contact">Hire me</a>
       </div>
     </div>
   </section>
 
-  <section id="skills" class="section alt on-paper">
+  <section class="section alt on-paper">
     <div class="wrap">
-      <div class="section-head">
-        <span class="mono">02 Skills</span>
-        <h2>What I use, grouped by the job it does.</h2>
-      </div>
-      <dl class="skills">
-        <div class="skill-row"><dt>Languages</dt><dd>JavaScript, TypeScript, Python, C++, SQL, Bash</dd></div>
-        <div class="skill-row"><dt>Front end</dt><dd>React, Next.js, React Native, Expo, Tailwind CSS, HTML and CSS</dd></div>
-        <div class="skill-row"><dt>Back end</dt><dd>Node.js, Express, FastAPI, Flask, REST, GraphQL</dd></div>
-        <div class="skill-row"><dt>Data</dt><dd>MongoDB, PostgreSQL, Supabase, Redis, Firebase</dd></div>
-        <div class="skill-row"><dt>Machine learning</dt><dd>LLM integration, RAG, prompt engineering, OpenAI API, Anthropic API, Groq, Hugging Face, TensorFlow, PyTorch, XGBoost, scikit-learn, SMOTE, computer vision, ViT</dd></div>
-        <div class="skill-row"><dt>Deployment</dt><dd>Docker, GitHub Actions, CI/CD, Vercel, Render, AWS, Linux, Nginx</dd></div>
-        <div class="skill-row"><dt>Embedded</dt><dd>ESP32, Arduino, MQTT, DHT22, BMP280, C++ firmware</dd></div>
-        <div class="skill-row"><dt>Practice</dt><dd>Git, Agile and Scrum, system design, API design, unit testing, Figma, Postman</dd></div>
-      </dl>
+      <div class="section-head"><h2>Selected work</h2></div>
+      <article class="feature">
+        <a class="shot" href="https://fadaconchambers.vercel.app" target="_blank" rel="noopener" aria-label="Open Fadacon and CG Chambers"><img src="assets/prev-fadacon.webp" width="900" height="600" alt="" loading="lazy" /></a>
+        <div>
+          <h3>Fadacon and CG Chambers</h3>
+          <p class="card-type" style="margin-top:var(--s1)">Law firm, Abuja</p>
+          <dl><dt>The problem</dt><dd>Visitors needed a way to explain their legal matter to the firm.</dd><dt>What I built</dt><dd>An enquiry form that reaches the firm as a structured WhatsApp or email message, on a navy and gold corporate site.</dd></dl>
+          <p class="actions"><a class="link" href="https://fadaconchambers.vercel.app" target="_blank" rel="noopener">Visit the site</a><a class="link" href="work.html#work-fadacon">Project details</a></p>
+        </div>
+      </article>
+      <article class="feature flip">
+        <a class="shot" href="https://naijafactcheck-lilac.vercel.app/" target="_blank" rel="noopener" aria-label="Open NaijaFactCheck"><span class="cover cover-burgundy" style="display:flex"><span class="cover-kind">Claim verification</span><span class="cover-mark">Naija FactCheck</span></span></a>
+        <div>
+          <h3>NaijaFactCheck</h3>
+          <p class="card-type" style="margin-top:var(--s1)">My own product</p>
+          <dl><dt>The problem</dt><dd>News claims are hard to check quickly, especially ones from Nigerian media.</dd><dt>What I built</dt><dd>A checker that compares each claim with web sources, using Llama 3.1 on Groq for the analysis and Supabase for accounts and saved checks.</dd></dl>
+          <p class="actions"><a class="link" href="https://naijafactcheck-lilac.vercel.app/" target="_blank" rel="noopener">Visit the site</a><a class="link" href="work.html#work-naijafactcheck">Project details</a></p>
+        </div>
+      </article>
+      <p><a class="btn btn-line" href="work.html">See all ten projects</a></p>
     </div>
   </section>
 
-  <section id="about" class="section on-paper">
+  <section class="section on-paper">
     <div class="wrap">
-      <div class="section-head">
-        <span class="mono">03 About</span>
-        <h2>Four years from exercises to systems people use.</h2>
+      <div class="section-head"><h2>What I can build for you</h2></div>
+      <div class="rows">
+        <div class="row"><h3>Websites</h3><p>Business, firm and restaurant sites that work well on a phone and send enquiries or orders where you already read them.</p><a class="link" href="work.html#work-fadacon">See an example</a></div>
+        <div class="row"><h3>Web apps</h3><p>Dashboards, online stores and tools, from the screen people use to the server and database behind it.</p><a class="link" href="work.html#work-eko">See an example</a></div>
+        <div class="row"><h3>Business systems</h3><p>Internal software such as staff ERP and school management systems.</p><a class="link" href="work.html#work-matong">See an example</a></div>
       </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I studied Software Engineering at Bowen University in Iwo and graduated in 2026. Over those four years I moved from classroom exercises to things that run for real users: a sensor network, a fraud model, a mobile app, and websites and an ERP system for businesses across Nigeria.</p>
-          <p>My final year project was the ESP32 weather station. I wrote the firmware in C++, the backend in Node.js and the dashboard in Next.js, then defended it. In the same semester I built or helped build three more projects for classmates.</p>
-          <p>I work across the stack, from firmware to the deployed site, and I put everything on the public internet so it can be checked.</p>
-        </div>
-        <dl class="facts">
-          <div><dt class="mono">Education</dt><dd>B.Sc. Software Engineering, Bowen University, Iwo, 2022 to 2026</dd></div>
-          <div><dt class="mono">Location</dt><dd>Lagos, Nigeria. Open to remote work and relocation.</dd></div>
-          <div><dt class="mono">Focus</dt><dd>Web applications, machine learning, IoT, ERP systems</dd></div>
-          <div><dt class="mono">Reply time</dt><dd>Usually within 24 hours</dd></div>
-        </dl>
-      </div>
+    </div>
+  </section>
+
+  <section class="section alt on-paper">
+    <div class="wrap">
+      <div class="section-head"><h2>How a project goes</h2></div>
+      <ol class="steps">
+        <li><h3>Talk</h3><p>We go through the goal, who will use it and what content you have. You get a written scope and a quote.</p></li>
+        <li><h3>Design</h3><p>We agree on layout, type and colour using your real content.</p></li>
+        <li><h3>Build</h3><p>You follow progress on a private preview link, from your own phone.</p></li>
+        <li><h3>Launch</h3><p>I put it online, check it on phones and laptops, and show you how to run it.</p></li>
+      </ol>
     </div>
   </section>
 
   <section id="contact" class="section alt on-paper">
     <div class="wrap">
       <div class="section-head">
-        <span class="mono">04 Contact</span>
         <h2>Hiring, or have a site to build? Write to me.</h2>
       </div>
       <div class="contact-grid">
@@ -561,5 +179,6 @@ section[id] { scroll-margin-top: var(--header-h); }
     </div>
   </div>
 </footer>
+<script src="assets/theme.js"></script>
 </body>
 </html>
